@@ -1,0 +1,48 @@
+h2{
+ font-family: Arial, Helvetica, sans-serifs;
+ margin: 0;
+ 
+}
+
+.container{
+width: 350px;
+margin: 100px auto;
+background-color: aliceblue;
+padding: 30px;
+border-radius: 8px;
+text-align: center;
+}
+
+.title{
+    margin-bottom: 20px;
+}
+
+.form{
+    text-align: left;
+}
+
+.label{
+    display: block;
+    margin-top: 25px;
+}
+
+.input{
+    width: 250px;
+    padding: 8px;
+    margin: 10px;
+    font-size: 15px;
+}
+.btn{
+    display: block;
+    width: 50px;
+    margin:  20px auto;
+    padding: 10px;
+    background-color: azure;
+    color: black;
+    text-align: center;
+    border-radius: 5px;
+}
+
+p{
+    text-align: center;
+}
